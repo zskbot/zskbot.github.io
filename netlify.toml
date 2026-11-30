@@ -11,7 +11,6 @@
   command = "echo 'No build needed'"
   publish = "public"
 
-# Never publish the Production context from this repository.
-# Pull requests remain eligible for Deploy Preview builds.
+# Do not run builds or publish from the production context.
 [context.production]
   ignore = "exit 0"
